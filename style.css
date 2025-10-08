@@ -1,0 +1,52 @@
+body {
+  text-align: center;
+  background-color: gray;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding-top: 50px;
+}
+
+h1 {
+  color: orange;
+  font-size: 40px;
+  position: relative;
+  top: -15px;
+
+}
+
+#dice {
+  font-size: 100px;
+  margin: 20px auto;
+  transition: transform 0.2s;
+}
+
+button {
+  background-color: orange;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 10px;
+  font-size: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: darkorange;
+  color: Green;
+  transition: 1.2s;
+}
+
+#resetBtn:hover {
+  background-color: darkorange;
+  color:red;
+  transition:1.2s;
+}
+
+#message {
+  font-size: 18px;
+  margin-top: 10px;
+  position: relative;
+  bottom: -15px;
+}
